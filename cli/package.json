@@ -1,0 +1,30 @@
+{
+  "name": "vertov-cli",
+  "version": "0.2.0",
+  "description": "Command line for Vertov: upload videos, list recordings, copy share links, start a recording.",
+  "type": "module",
+  "bin": {
+    "vertov": "vertov.mjs"
+  },
+  "files": [
+    "vertov.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "AGPL-3.0-only",
+  "homepage": "https://vertov.app/docs/api#cli",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankurmans/vertov-screen-recorder.git",
+    "directory": "cli"
+  },
+  "keywords": [
+    "vertov",
+    "screen-recording",
+    "video",
+    "upload",
+    "cli"
+  ]
+}
