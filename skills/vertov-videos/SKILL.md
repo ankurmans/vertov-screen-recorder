@@ -1,18 +1,18 @@
 ---
 name: vertov-videos
-description: Work with Vertov screen recordings. Use when the user shares a vertov.app link, asks about something they or a teammate recorded, wants a document written from a recording, or wants a video file turned into a share link.
+description: Work with Vertov screen recordings. Use when the user shares a Vertov recording, asks about something they or a teammate recorded, wants a document written from a recording, or wants a video file uploaded.
 ---
 
 # Working with Vertov videos
 
-Vertov is a screen recorder. Every recording has a share link like `https://vertov.app/k3J9x2ab`, a transcript and, once processed, a summary and chapters. The Vertov connector gives you tools to read and add videos in the workspace the user connected.
+Vertov is a screen recorder. Every recording has a share page, a transcript and, once processed, a summary and chapters. The Vertov connector gives you tools to read and add videos in the workspace the user connected.
 
 ## Reading a recording
 
-- When the user pastes a Vertov link and wants something done from it (a bug fixed, a process followed, a change made), call `get_video_prompt`. It returns what the person showed and said, in order, with timestamps and any clicks the Chrome extension captured.
+- When the user shares a Vertov recording and wants something done from it (a bug fixed, a process followed, a change made), call `get_video_prompt`. It returns what the person showed and said, in order, with timestamps and any clicks the Chrome extension captured.
 - For the raw facts (title, status, summary, chapters, full transcript), call `get_video`.
 - If `status` isn't `ready`, or there's no transcript yet, tell the user the video is still processing rather than guessing at its contents.
-- Quote timestamps as `m:ss` so the user can jump to them. A link to a moment is the share link with `?t=<seconds>`.
+- Quote timestamps as `m:ss` so the user can jump to them.
 
 ## Finding recordings
 
@@ -26,9 +26,9 @@ Vertov is a screen recorder. Every recording has a share link like `https://vert
 
 ## Adding videos
 
-- `upload_video` with `data_base64` uploads a file of up to about 15 MB and returns its share link. For a larger file, tell the user to upload it on the Vertov website.
-- `create_video_from_url` copies a video from a public https URL.
-- After uploading, give the user the share link. New videos are visible to anyone with the link unless the user changes that on the video page.
+- `upload_video` with `data_base64` uploads a file of up to about 15 MB and returns its share page. For a larger file, tell the user to upload it in the Vertov app.
+- `create_video_from_url` copies a video from a public web address.
+- After uploading, give the user the share page. New videos are visible to anyone who has it unless the user changes that on the video page.
 
 ## Comments
 

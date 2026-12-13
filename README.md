@@ -12,11 +12,9 @@ Vertov is a screen recorder that gives every recording a share link, a transcrip
 
 It includes the Vertov MCP server and a skill that explains how to use its tools.
 
-## Setup
+## Signing in
 
-1. Add Vertov from the Claude plugin directory.
-2. When Claude first uses Vertov, it asks you to sign in. Sign in with your Vertov account, pick a workspace and choose Allow.
-3. To disconnect later, open Settings in Vertov, then Agents, then Connected apps.
+The first time Claude uses Vertov, it asks you to sign in. Sign in with your Vertov account, pick a workspace and choose Allow. To disconnect later, open Settings in Vertov, then Agents, then Connected apps.
 
 You need a Vertov account. It's free during early access.
 
